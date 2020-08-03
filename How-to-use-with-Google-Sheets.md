@@ -17,4 +17,6 @@ This How-to runs through getting tax tables setup in Google Sheets so you can pe
 4.  Now use the formulas. Once the script is saved, you can call the tax formulas from the sheet:
      ![Calling a tax formula](https://bradgessler.s3.amazonaws.com/screenshots/SWytmYwXQA.png)
 
+Have a look at and copy the []Example Worksheet](https://docs.google.com/spreadsheets/d/1xPo5SY2fIK1NI8IJxlMazPqYb3tpRYWj750_gDQLcTs/edit) to see how it works.
+
 That's it! Happy budgeting!
